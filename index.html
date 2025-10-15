@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obed Kiplimo | Cybersecurity Portfolio</title>
+    <style>
+        /* --- Basic Setup & Typography --- */
+        :root {
+            --bg-color: #121212;
+            --surface-color: #1e1e1e;
+            --primary-text-color: #e0e0e0;
+            --secondary-text-color: #b3b3b3;
+            --accent-color: #00aaff;
+            --border-color: #333333;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--primary-text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- Headings & Links --- */
+        h1, h2, h3, h4 {
+            color: white;
+            margin-bottom: 0.5em;
+        }
+
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 1.5rem; color: var(--secondary-text-color); font-weight: 400; }
+        h3 { font-size: 1.75rem; border-bottom: 2px solid var(--accent-color); padding-bottom: 10px; margin-top: 40px; }
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Header Section --- */
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header .tagline {
+            font-size: 1.1rem;
+            color: var(--secondary-text-color);
+            font-style: italic;
+            max-width: 600px;
+            margin: 1em auto 0;
+        }
+
+        /* --- Section Styling --- */
+        section {
+            padding: 20px 0;
+        }
+
+        /* --- Skills Section --- */
+        #skills ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        #skills li {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+        }
+        
+        #skills h4 {
+            margin-top: 0;
+            color: var(--accent-color);
+        }
+
+        /* --- Projects Section --- */
+        .project-card {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 30px;
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .project-card h4 {
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        .project-card .meta {
+            font-size: 0.9rem;
+            color: var(--secondary-text-color);
+            margin-bottom: 15px;
+        }
+
+        .project-card strong {
+            color: var(--primary-text-color);
+        }
+        
+        .project-card .link {
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        /* --- Contact Section --- */
+        #contact ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+        
+        #contact li {
+            font-size: 1.1rem;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid var(--border-color);
+            color: var(--secondary-text-color);
+            font-size: 0.9rem;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.25rem; }
+            .container { padding: 15px; }
+            #contact ul { flex-direction: column; gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>OBED KIPLIMO</h1>
+            <h2>Undergraduate in Computer Security & Forensics</h2>
+            <p class="tagline">"Passionate about identifying and mitigating digital threats to protect critical infrastructure."</p>
+        </header>
+
+        <main>
+            <section id="about">
+                <h3>About Me</h3>
+                <p>
+                    My journey into cybersecurity began when I was exploring my academic path. I was immediately drawn to the complex challenges and critical importance of digital security, discovering a field where my passion for problem-solving could have a real-world impact.
+                </p>
+                <p>
+                    Throughout my studies, I've developed a strong focus on offensive security, with a particular passion for <strong>penetration testing</strong>. I am fascinated by the process of thinking like an attacker to uncover vulnerabilities and test defenses before they can be exploited. My ultimate goal is to become a Cybersecurity and Digital Forensics Expert, specializing in cyber threat analysis, incident response, and digital evidence investigation. I am driven to make a tangible impact in the fight against cybercrime by protecting digital systems, data, and users from evolving security threats.
+                </p>
+            </section>
+
+            <section id="skills">
+                <h3>Skills & Technologies</h3>
+                <ul>
+                    <li>
+                        <h4>Cybersecurity & Forensics</h4>
+                        <p><strong>Tools:</strong> Kali Linux, Wireshark, Nmap,CrypTool</p>
+                        <p><strong>Concepts:</strong> Incident Response, Network Protocols</p>
+                    </li>
+                    <li>
+                        <h4>Programming & Scripting</h4>
+                        <p>Python, Java, C++,JavaScript</p>
+                    </li>
+                    <li>
+                        <h4>Web Development</h4>
+                        <p>React, General Web Development Principles</p>
+                    </li>
+                    <li>
+                        <h4>Platforms & Tools</h4>
+                        <p>Docker</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="projects">
+                <h3>Projects</h3>
+                <article class="project-card">
+                    <h4>Concurrent Port Scanning Tool</h4>
+                    <p class="meta"><strong>Technologies Used:</strong> C++, JavaScript, HTML, Concurrency/Multi-threading</p>
+                    <p>
+                        <strong>The Problem:</strong> A sequential port scanner is extremely inefficient, as each closed port triggers a long socket timeout, making the tool impractical for scanning a range of ports.
+                    </p>
+                    <p>
+                        <strong>My Solution:</strong> I re-architected the scanner's C++ backend to use a pool of worker threads, allowing multiple ports to be scanned in parallel. This dramatically reduced scan time and improved responsiveness. I also developed a clean web interface with HTML and JavaScript for user interaction.
+                    </p>
+                    <a href="https://github.com/Torostar/port-scanner" target="_blank" rel="noopener noreferrer" class="link">View on GitHub &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <h4>Mboga Fresh E-commerce Platform</h4>
+                    <p class="meta"><strong>Technologies Used:</strong> React (Frontend), Node.js (Backend) | <strong>My Role:</strong> Frontend Developer</p>
+                    <p>
+                        <strong>Contribution & Process:</strong> As the Frontend Developer, I built a responsive user interface using React. My key contributions included developing the UI for user authentication and implementing the client-side workflow for a secure payment gateway.
+                    </p>
+                    <p>
+                        <strong>Security Focus:</strong> I prioritized secure coding practices by ensuring user credentials were handled safely, integrating a trusted third-party payment provider to protect financial data, and implementing client-side input validation to mitigate risks like Cross-Site Scripting (XSS).
+                    </p>
+                    <a href="https://github.com/Torodash/Mboga-Fresh" target="_blank" rel="noopener noreferrer" class="link">View on GitHub &rarr;</a>
+                </article>
+            </section>
+
+            <section id="contact">
+                <h3>Contact</h3>
+                <p>I am always open to discussing new opportunities and challenges in the cybersecurity space. Feel free to connect with me.</p>
+                <ul>
+                    <li><a href="mailto:kiplimoobed2003@gmail.com">Email: kiplimoobed2003@gmail.com</a></li>
+                    <li><a href="https://linkedin.com/in/obed-kiplimo-b96b62386" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li>
+                    <li><a href="https://github.com/Torostar" target="_blank" rel="noopener noreferrer">GitHub Profile</a></li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Obed Kiplimo. All rights reserved.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
